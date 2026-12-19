@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>대장간의 전설 - 영웅의 무기를 만드는 대장장이 경영 시뮬레이션</title>
+  <meta name="description" content="영웅이 되는 게임이 아니라 영웅의 무기를 만드는 게임. 3년 안에 길드 마스터 인가를 받아 대장간을 지켜 내는 도트 감성 제작·상점 경영 시뮬레이션, 대장간의 전설.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="대장간의 전설">
+  <meta property="og:description" content="내가 만든 무기가 이야기가 되어 돌아온다. 도트 감성 대장간 경영 시뮬레이션.">
+  <meta property="og:image" content="assets/posters/title.jpg">
+  <meta name="theme-color" content="#1c1426">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+  <header class="nav" id="nav">
+    <a class="nav__logo" href="#top">대장간의 전설</a>
+    <nav>
+      <ul class="nav__menu" id="nav-menu">
+        <li><a href="#concept">컨셉</a></li>
+        <li><a href="#loop">한 주의 흐름</a></li>
+        <li><a href="#craft">4공정 제작</a></li>
+        <li><a href="#trade">흥정과 무용담</a></li>
+        <li><a href="#goal">길드 심사</a></li>
+        <li><a href="#info">정보</a></li>
+      </ul>
+    </nav>
+    <button class="nav__toggle" id="nav-toggle" aria-label="메뉴 열기" aria-expanded="false" aria-controls="nav-menu"><span></span><span></span><span></span></button>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <video class="hero__bg" data-media="title" muted loop playsinline autoplay preload="metadata" aria-hidden="true"></video>
+      <div class="hero__shade"></div>
+      <div class="container hero__inner">
+        <span class="badge">Windows PC · 도트 감성 경영 시뮬레이션</span>
+        <h1>대장간의 전설</h1>
+        <p class="hero__catch">영웅이 되는 게임이 아니라,<br><em>영웅의 무기</em>를 만드는 게임.</p>
+        <p class="hero__sub">변방 마을 잿빛골. 3년 안에 길드 마스터 인가를 받아 스승의 대장간을 지켜 내세요.</p>
+        <div class="cta">
+          <a class="btn btn--primary" href="#craft">제작 영상 보기</a>
+          <a class="btn btn--ghost" href="#info">게임 정보</a>
+        </div>
+        <ul class="stats">
+          <li><strong>144주</strong><span>3년 × 48주</span></li>
+          <li><strong>30종</strong><span>무기 레시피</span></li>
+          <li><strong>4공정</strong><span>미니게임 제작</span></li>
+          <li><strong>3종</strong><span>엔딩</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CONCEPT -->
+    <section class="section" id="concept">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">CONCEPT</p>
+          <h2>팔고 나면 끝이 아닙니다</h2>
+          <p class="lead">웹소설 속 대장장이처럼, 장인이 실력을 쌓아 이름을 얻는 이야기. 내가 만든 무기가 세상에서 어떻게 쓰였는지 끝까지 들려줍니다.</p>
+        </header>
+        <div class="grid grid--3" id="concept-cards"></div>
+      </div>
+    </section>
+
+    <!-- LOOP -->
+    <section class="section section--alt" id="loop">
+      <div class="container split">
+        <div class="split__text reveal">
+          <p class="eyebrow">WEEKLY LOOP</p>
+          <h2>1주 1턴, 다섯 단계</h2>
+          <p class="lead">대장장이가 걸어 다니는 측면 단면 2D 월드에서 재료를 사고, 무기를 만들고, 장날에 손님을 맞습니다. '주 종료'를 누르면 다음 주가 옵니다.</p>
+          <ol class="steps" id="loop-steps"></ol>
+        </div>
+        <figure class="frame reveal">
+          <video data-media="walk" muted loop playsinline preload="none" aria-label="대장장이가 마을을 걸어 다니는 장면"></video>
+          <figcaption>대장장이가 직접 걸어 다니며 일하는 월드</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- CRAFT -->
+    <section class="section" id="craft">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">CRAFTING</p>
+          <h2>네 번의 손맛, 네 가지 조작</h2>
+          <p class="lead">가열 · 단조 · 담금질 · 연마. 공정마다 조작이 다르고, 점수가 곧 무기 품질이 됩니다. 등급이 오를수록 새로운 변수가 등장합니다.</p>
+        </header>
+        <div class="craft reveal">
+          <div class="craft__tabs" role="tablist" id="craft-tabs" aria-label="제작 공정"></div>
+          <div class="craft__level" role="group" aria-label="난이도" id="craft-level"></div>
+          <div class="craft__stage">
+            <figure class="frame frame--lg">
+              <video id="craft-video" muted loop playsinline preload="none" aria-label="제작 공정 영상"></video>
+            </figure>
+            <div class="craft__info" id="craft-info" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRADE -->
+    <section class="section section--alt" id="trade">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">STORY OF WEAPONS</p>
+          <h2>단서를 읽고, 값을 부르고, 이야기를 듣다</h2>
+        </header>
+        <div class="grid grid--3" id="trade-cards"></div>
+      </div>
+    </section>
+
+    <!-- GOAL -->
+    <section class="section" id="goal">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">GUILD REVIEW</p>
+          <h2>해마다 한 번, 길드 심사</h2>
+          <p class="lead">48주차에 심사관 오스왈드가 찾아옵니다. 네 기준 중 하나라도 못 채우면 폐업입니다.</p>
+        </header>
+        <div class="table-wrap reveal">
+          <table class="review-table" id="review-table"></table>
+        </div>
+        <div class="endings reveal" id="endings"></div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="section section--alt" id="gallery">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">GALLERY</p>
+          <h2>장면 모아 보기</h2>
+        </header>
+        <div class="gallery" id="gallery-grid"></div>
+      </div>
+    </section>
+
+    <!-- INFO -->
+    <section class="section" id="info">
+      <div class="container split split--top">
+        <div class="reveal">
+          <p class="eyebrow">GAME INFO</p>
+          <h2>게임 정보</h2>
+          <dl class="spec" id="spec"></dl>
+        </div>
+        <div class="reveal">
+          <p class="eyebrow">CAST</p>
+          <h2>단골 모험가</h2>
+          <p class="lead">호감도가 오르면 개인 이야기와 전용 레시피가 열립니다. 단골이 원정에서 죽으면 그 이야기도 끝납니다.</p>
+          <ul class="cast" id="cast"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CREDITS -->
+    <section class="section section--alt" id="credits">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">CREDITS</p>
+          <h2>사용한 리소스</h2>
+          <p class="lead">공개 에셋은 라이선스에 따라 사용했고, 실내·소품·인물 도트·스탠딩 13명·UI 판은 직접 그렸습니다.</p>
+        </header>
+        <ul class="credits reveal" id="credit-list"></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <strong>대장간의 전설</strong>
+      <p>대학 기말 프로젝트로 제작된 게임입니다. · Unity 2022.3 · C#</p>
+    </div>
+  </footer>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+/* 디자인 토큰 + 리셋 + 타이포 */
+:root {
+  --bg: #1c1426;
+  --bg-alt: #241a31;
+  --surface: #2e2240;
+  --line: rgba(255, 255, 255, .1);
+  --text: #f2ead9;
+  --muted: #b8aac8;
+  --accent: #f2a541;
+  --accent-ink: #2a1a08;
+  --ember: #e4572e;
+  --radius: 14px;
+  --maxw: 1120px;
+  --font-body: 'Noto Sans KR', system-ui, sans-serif;
+  --font-title: 'Gowun Batang', 'Noto Sans KR', serif;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 400 1rem/1.75 var(--font-body); -webkit-font-smoothing: antialiased; }
+img, video { max-width: 100%; display: block; }
+a { color: inherit; text-decoration: none; }
+ul, ol { margin: 0; padding: 0; list-style: none; }
+h1, h2, h3, p, dl, dd, figure { margin: 0; }
+h1, h2, h3 { font-family: var(--font-title); line-height: 1.25; }
+h2 { font-size: clamp(1.7rem, 3.4vw, 2.5rem); margin-bottom: .6rem; }
+h3 { font-size: 1.2rem; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { animation: none !important; transition: none !important; } }
